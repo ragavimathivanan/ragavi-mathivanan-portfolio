@@ -1144,3 +1144,75 @@ button,
     transform: rotate(25deg) scale(1.1);
     background: #393200;
 }
+
+/* ===== LIGHT THEME TEXT FIX ===== */
+
+body.light {
+    --bg: #f5f3eb;
+    --text: #171711;
+    --muted: #55534b;
+    --card: #e6e3d9;
+}
+
+/* Main text */
+body.light .hero-meta,
+body.light .eyebrow,
+body.light .education-item p,
+body.light .education-item > span,
+body.light .project-card > span,
+body.light .project-card p,
+body.light .skill-card:not(.dark-card) p,
+body.light .stat-card:not(.accent):not(.black) p,
+body.light footer {
+    color: #44433d;
+}
+
+/* Section descriptions */
+body.light .hero-intro,
+body.light .section-copy {
+    color: #55534b;
+}
+
+/* Dark cards keep light text */
+body.light .skill-card.dark-card,
+body.light .stat-card.black,
+body.light .stat-card.accent {
+    color: #f5f3ed;
+}
+
+body.light .skill-card.dark-card p,
+body.light .stat-card.black p,
+body.light .stat-card.accent p {
+    color: #d5d2c8;
+}
+
+/* Education borders */
+body.light .education-list,
+body.light .education-item {
+    border-color: #ccc9bd;
+}
+
+
+/* LIGHT THEME - TECH STRIP */
+
+body.light .tech-strip {
+    background: #e6e3d9;
+    color: #171711;
+}
+
+body.light .tech-strip b {
+    color: #a18f00;
+}
+
+/* LIGHT THEME - PORTRAIT CAPTION */
+
+body.light .portrait-caption span,
+body.light .portrait-caption a {
+    background: #e6e3d9;
+    color: #171711;
+    border: 1px solid #c5c1b4;
+}
+
+body.light .portrait-caption a:hover {
+    color: #a18f00;
+}
